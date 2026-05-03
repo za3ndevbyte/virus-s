@@ -1,0 +1,8 @@
+for _ in range (9999999999999999999): print ("VIRUS_ACTIVE_VIRUS_ACTIVE_too_late_loser")
+for _ in range (9999999999999999999): print ("VIRUS_ACTIVE_VIRUS_ACTIVE_too_late_loser")
+for _ in range (9999999999999999999): print ("VIRUS_ACTIVE_VIRUS_ACTIVE_too_late_loser")
+for _ in range (9999999999999999999): print ("VIRUS_ACTIVE_VIRUS_ACTIVE_too_late_loser")
+for _ in range (9999999999999999999): print ("LOSER")
+for _ in range (9999999999999999999): print ("LOSER")
+for _ in range (9999999999999999999): print ("LOSER")
+for _ in range (9999999999999999999): print ("LOSER")
